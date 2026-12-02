@@ -1,0 +1,22 @@
+{
+  "name": "portmaster",
+  "version": "0.1.0",
+  "description": "Check if a TCP port is free, see which process holds it, and kill it from an arrow-key menu.",
+  "type": "module",
+  "bin": {
+    "portmaster": "./bin/portmaster.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bin/portmaster.js",
+    "test": "node --test",
+    "link:global": "bun link"
+  },
+  "license": "MIT"
+}
