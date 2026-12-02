@@ -1,5 +1,7 @@
 # portmaster
 
+![Vibe-Coded](https://img.shields.io/badge/Pure-vibe%20coded-FFD60A?style=for-the-badge&labelColor=222)
+
 Check whether a TCP port is free. If it is taken, show the PID/process holding it and let you kill it from an arrow-key menu.
 
 ```
